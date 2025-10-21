@@ -1,0 +1,160 @@
+/* Color Palette
+#124559 - Deep Teal
+#598392 - Slate Blue-Green
+#AEC3B0 - Soft Sage
+#EFF6E0 - Light Cream
+*/
+
+/* Global styles 
+------------------------------------*/
+.content-wrap {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 50px;
+  overflow: hidden;
+}
+
+/* Box Model Fix */
+html {
+  box-sizing: border-box;
+}
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+.column-narrow {
+  width: 30%;
+  float: left;
+  padding-right: 3%;
+  min-height: 175px;
+}
+
+.column-wide {
+  width: 70%;
+  float: left;
+  min-height: 225px;
+}
+
+/* Navigation Menu
+------------------------------------*/
+nav {
+  background-color: #124559;
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+
+nav .content-wrap {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px;
+}
+
+nav a {
+  color: #eff6e0;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  color: #aec3b0;
+}
+
+/* body {
+  background: skyblue;
+} */
+
+/* Header & Footer 
+------------------------------------*/
+header,
+footer {
+  background-color: #124559;
+  color: white;
+}
+
+.profile-img {
+  /* width: 300px; */
+  border-radius: 50%;
+  /* float: left; */
+  /* margin-right: 30px; */
+}
+
+/* Work Experience
+------------------------------------*/
+section.work_exper {
+  background-color: #598392;
+}
+
+/* Education
+------------------------------------*/
+section.edu {
+  background-color: #aec3b0;
+  background: linear-gradient(
+      to bottom,
+      rgba(18, 69, 89, 0.85),
+      rgba(89, 131, 146, 0.75)
+    ),
+    url("../images/CSUN-campus-aerial.png") no-repeat center center;
+
+  background-size: cover;
+  background-attachment: fixed;
+  color: white;
+}
+
+header h1,
+header h2 {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+h1 {
+  font-size: 2.5em;
+}
+
+h2 {
+  font-size: 1.8em;
+  margin-top: 0;
+}
+
+body {
+  font-family: "Zalando Sans", sans-serif;
+  padding-top: 60px;
+  margin: 0;
+}
+
+header img {
+  width: 250px; /* overall size */
+  height: auto; /* keeps correct proportions */
+  object-fit: cover; /* crops */
+}
+
+.contact-info a i {
+  margin-right: 8px;
+}
+
+footer {
+  text-align: center;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+footer a:hover {
+  color: #eff6e0;
+}
+
+.contact-info a {
+  padding: 10px;
+  display: inline-block;
+}
